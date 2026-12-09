@@ -1,0 +1,33 @@
+{
+  "title": "Pierre and the pepper stew",
+  "format": "carousel",
+  "post_type": "carousel",
+  "tags": [
+    "gouache",
+    "gouacheillustration",
+    "gouachepainting",
+    "gouacheandink",
+    "handpainted",
+    "christmasillustration",
+    "christmasstory",
+    "storytelling",
+    "cozychristmas",
+    "cooking",
+    "oldstove",
+    "pepperstew",
+    "foodillustration",
+    "foodzine",
+    "grandparents"
+  ],
+  "pin_to_date": "",
+  "slides": [
+    {
+      "file": "01.jpg",
+      "alt": "Gouache painting of an elderly man with a grey beard in a blue hooded sweater and dark suspenders, stirring a pot of stew on an old round iron stove with a chimney pipe and a kettle, in a kitchen with green patterned upper walls, a pale wall and a red floor."
+    },
+    {
+      "file": "02.jpg",
+      "alt": "Closer view of the same painting: the grey-bearded man in a blue sweater stands at the old stove, stirring a pink-striped pot with a wooden spoon beside a dark kettle, his dark trousers and black boots against the red floor."
+    }
+  ]
+}
