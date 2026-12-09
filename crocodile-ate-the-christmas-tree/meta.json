@@ -1,0 +1,44 @@
+{
+  "title": "Who ate the Christmas tree?",
+  "format": "carousel",
+  "post_type": "carousel",
+  "tags": [
+    "storytelling",
+    "gouache",
+    "gouacheillustration",
+    "gouachepainting",
+    "gouacheandink",
+    "handpainted",
+    "crocodile",
+    "crocodileillustration",
+    "christmasillustration",
+    "christmastree",
+    "catsofinstagram",
+    "illustration",
+    "funnyillustration",
+    "holidayillustration"
+  ],
+  "pin_to_date": "",
+  "slides": [
+    {
+      "file": "01.jpg",
+      "alt": "Close-up gouache painting of a green crocodile lying on a dark brown chaise longue against a pink wall, its mouth stretched wide open into a deep dark hollow shaped like a tree."
+    },
+    {
+      "file": "02.jpg",
+      "alt": "The full sheet of the same painting on a wooden table: the crocodile on the chaise longue with its jaws wide open, a dark tree-shaped shadow above it and outlined pink fireplace and candlesticks behind."
+    },
+    {
+      "file": "03.jpg",
+      "alt": "The full sheet of the second painting on a wooden table: a crocodile on the carpet with a huge bulging brown belly topped by orange tiers and a small pink star, like a swallowed Christmas tree."
+    },
+    {
+      "file": "04.jpg",
+      "alt": "Close-up gouache painting of a green crocodile with its mouth open, resting on a pink carpet, with an enormous round dark brown belly stepped with orange tree-like layers rising behind it."
+    },
+    {
+      "file": "05.jpg",
+      "alt": "Wider close-up of the crocodile with a guilty-innocent look and mouth open, its oversized belly shaped like a Christmas tree with a pink star at the tip, against a pink wall."
+    }
+  ]
+}
