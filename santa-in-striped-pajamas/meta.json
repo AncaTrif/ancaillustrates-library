@@ -1,0 +1,37 @@
+{
+  "title": "Santa in striped pajamas",
+  "format": "carousel",
+  "post_type": "carousel",
+  "tags": [
+    "gouache",
+    "gouacheillustration",
+    "gouachepainting",
+    "gouacheandink",
+    "handpainted",
+    "santa",
+    "santaclaus",
+    "christmasillustration",
+    "christmasart",
+    "holidayillustration",
+    "winterillustration",
+    "pajamas",
+    "northpole",
+    "illustration",
+    "illustrationart"
+  ],
+  "pin_to_date": "",
+  "slides": [
+    {
+      "file": "01.jpg",
+      "alt": "Gouache painting of a bearded Santa in orange and white striped pajamas and a red nightcap, glasses on his nose, tiptoeing across a dark brown floor against a soft pink wall. He holds one wrapped gift high above his head and another in his lowered hand."
+    },
+    {
+      "file": "02.jpg",
+      "alt": "The same Santa painting in striped pajamas, shown in a black mat on a light wooden table. The pink wall and dark brown floor frame Santa as he balances a gift overhead."
+    },
+    {
+      "file": "03.jpg",
+      "alt": "The Santa in striped pajamas painting seen in a white mat on a wooden table, the pink and brown gouache scene with Santa holding up a small wrapped gift."
+    }
+  ]
+}
