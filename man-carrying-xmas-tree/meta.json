@@ -1,0 +1,49 @@
+{
+  "account": "ancaillustrates",
+  "title": "A tree for Emma",
+  "format": "carousel",
+  "post_type": "carousel",
+  "tags": [
+    "christmasstory",
+    "christmastree",
+    "storytelling",
+    "christmasillustration",
+    "winterillustration",
+    "holidayillustration",
+    "gouache",
+    "gouacheillustration",
+    "gouachepainting",
+    "gouacheandink",
+    "handpainted",
+    "moscow",
+    "illustration",
+    "xmas"
+  ],
+  "pin_to_date": "",
+  "slides": [
+    {
+      "file": "01.jpg",
+      "alt": "Close-up of a gouache painting: a man in a brown coat and dark fur hat, seen from behind, carries a bushy dark green Christmas tree in his arms along a pink street, with a grey glove on his hand. In the corner a smiling man in a red cap and fur-collared coat looks on."
+    },
+    {
+      "file": "02.jpg",
+      "alt": "Two people in long coats, one brown and one orange, walk hand in hand along a railing on a pink snowy street. A dark vintage car is parked above them, and the tip of a Christmas tree is visible in the corner."
+    },
+    {
+      "file": "03.jpg",
+      "alt": "Close-up of the profile of a smiling man in a red cap and a brown coat with a dark fur collar, against a pale snowy ground. Part of a dark Christmas tree enters the frame at the top left."
+    },
+    {
+      "file": "04.jpg",
+      "alt": "A man in a fur hat and brown coat, seen from behind, walks with a large bushy Christmas tree held against his side and snow boots on his feet. A couple in coats walks ahead of him on the pink street."
+    },
+    {
+      "file": "05.jpg",
+      "alt": "A church with an arched door and tall windows stands in the pink background of the painting, beside a dark vintage car on the road. Two people walk away in the foreground, and a Christmas tree peeks into the corner."
+    },
+    {
+      "file": "06.jpg",
+      "alt": "The whole gouache painting on a white table with paint tubes beside it: a pink winter street with a church and a black car at the top, a couple walking, a man carrying a Christmas tree, and a smiling man in a red cap in the foreground corner."
+    }
+  ]
+}
