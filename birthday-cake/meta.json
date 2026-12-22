@@ -1,0 +1,24 @@
+{
+  "account": "ancaillustrates",
+  "title": "Birthday Chocolate Cake",
+  "format": "reel",
+  "post_type": "reel",
+  "tags": [
+    "birthday",
+    "birthday cake",
+    "chocolate cake",
+    "illustration",
+    "gouache",
+    "stop motion",
+    "original art",
+    "sweets"
+  ],
+  "pin_to_date": "",
+  "cover": "cover.jpg",
+  "slides": [
+    {
+      "file": "reel.mp4",
+      "alt": "A stop motion video of a gouache painting: a woman in a pink party hat opens her mouth wide while a slice of chocolate cake slides across a lace tablecloth towards her."
+    }
+  ]
+}
