@@ -1,0 +1,31 @@
+{
+  "account": "ancaillustrates",
+  "title": "Painting the stove with aubergines",
+  "format": "reel",
+  "post_type": "reel",
+  "tags": [
+    "ink",
+    "gouache",
+    "illustration",
+    "gouacheillustration",
+    "inkillustration",
+    "gouacheandink",
+    "handpainted",
+    "baking",
+    "foodmaking",
+    "aubergine",
+    "aubergines",
+    "auberginesalad",
+    "stove",
+    "paintingprocess",
+    "timelapse"
+  ],
+  "pin_to_date": "",
+  "cover": "cover.jpg",
+  "slides": [
+    {
+      "file": "reel.mp4",
+      "alt": "Time-lapse of a gouache painting taking shape: an orange stove with a grey pipe, a figure in a blue sweater and striped sleeve leaning over it, a pale blue sky with clouds and green grass, ending with paper aubergines placed on the stove top."
+    }
+  ]
+}
