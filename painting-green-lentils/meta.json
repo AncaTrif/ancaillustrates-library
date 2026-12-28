@@ -1,0 +1,50 @@
+{
+  "account": "ancaillustrates",
+  "title": "Painting the green lentils pack",
+  "format": "carousel",
+  "post_type": "carousel",
+  "tags": [
+    "illustration",
+    "ink",
+    "inkillustration",
+    "acrylic",
+    "acrylics",
+    "acrylicpainting",
+    "greenlentils",
+    "lentils",
+    "pantrystaples",
+    "stilllife",
+    "foodillustration",
+    "lentilstew",
+    "plantbased",
+    "paintingprocess",
+    "handpainted"
+  ],
+  "pin_to_date": "",
+  "slides": [
+    {
+      "file": "01.jpg",
+      "alt": "Painting in progress on a wooden desk with paint tubes and brushes: a painted package of lentils with dark green dots on a mustard table, a pink hand and striped sleeve above it."
+    },
+    {
+      "file": "02.jpg",
+      "alt": "Close-up of the painting in progress: a pale green rectangular lentil package, a small white garlic-shaped object and a dark red pepper on a mustard table in front of a plum-colored wall, with a white plate below."
+    },
+    {
+      "file": "03.jpg",
+      "alt": "The lentil package now has a white label reading Bio Green Lentils, 500g, with a small sun logo, and a patch of dark green lentil dots at the top."
+    },
+    {
+      "file": "04.mp4",
+      "alt": "Video of a brush painting rows of small dark green lentil dots on the package, beside a pink hand."
+    },
+    {
+      "file": "05.jpg",
+      "alt": "The finished painting on white paper: a package of green lentils covered in dots, a dark red pepper, a white garlic-like object, a white chair and a plate with a small green sprig."
+    },
+    {
+      "file": "06.jpg",
+      "alt": "Close-up of the finished painting with a mustard and brown tiled floor, the lentil package, the pepper, the white chair and the plate."
+    }
+  ]
+}
