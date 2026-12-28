@@ -1,0 +1,50 @@
+{
+  "account": "ancaillustrates",
+  "title": "Painting the green lentils pack",
+  "format": "carousel",
+  "post_type": "carousel",
+  "tags": [
+    "illustration",
+    "ink",
+    "inkillustration",
+    "acrylic",
+    "acrylics",
+    "acrylicpainting",
+    "greenlentils",
+    "lentils",
+    "pantrystaples",
+    "stilllife",
+    "foodillustration",
+    "lentilstew",
+    "plantbased",
+    "paintingprocess",
+    "handpainted"
+  ],
+  "pin_to_date": "",
+  "slides": [
+    {
+      "file": "01.jpg",
+      "alt": "Close-up of the finished painting: a package of Bio Green Lentils covered in dark green dots, a dark red pepper and a white garlic-like object on a mustard and brown tiled floor, a white chair behind, and a white plate with a small green sprig below."
+    },
+    {
+      "file": "02.jpg",
+      "alt": "The finished painting on white paper, held in a hand: the green lentil package with its white label, the red pepper, the white chair, a plum wall with a pink hand above, and the plate in front."
+    },
+    {
+      "file": "03.jpg",
+      "alt": "The painting in progress: the lentil package has a white label reading Bio Green Lentils, 500g, with a small sun logo, and a patch of dark green dots at the top, on a mustard table in front of a plum wall."
+    },
+    {
+      "file": "04.jpg",
+      "alt": "The painting at an earlier stage: a pale green rectangular package with no label yet, beside a white garlic-like object and a dark red pepper on a mustard table, with a pink hand and striped sleeve above."
+    },
+    {
+      "file": "05.mp4",
+      "alt": "Video of a brush painting rows of small dark green lentil dots on the package, next to the hand-lettered label reading Bio Green Lentils, with a pink hand behind."
+    },
+    {
+      "file": "06.jpg",
+      "alt": "The painting at its first stage on a wooden desk with paint tubes, a palette and brushes: a dark green package covered in light dots on a mustard table, with a pink hand above it."
+    }
+  ]
+}
