@@ -1,0 +1,33 @@
+{
+  "account": "ancaillustrates",
+  "title": "A bowl of lemons",
+  "format": "carousel",
+  "post_type": "carousel",
+  "tags": [
+    "gouache",
+    "gouachepainting",
+    "gouacheillustration",
+    "handpainted",
+    "illustration",
+    "lemons",
+    "lemon",
+    "fruitbowl",
+    "stilllife",
+    "foodillustration",
+    "lemonade",
+    "ladolcevita",
+    "summervibes",
+    "pink"
+  ],
+  "pin_to_date": "",
+  "slides": [
+    {
+      "file": "01.jpg",
+      "alt": "A gouache still life of a round bowl of yellow-green lemons, seen from above, in a dark plum bowl on a soft pink and lilac background, held up by a hand in a room with a window and a wooden floor. One lemon is cut in half."
+    },
+    {
+      "file": "02.jpg",
+      "alt": "The same gouache painting of a bowl of yellow-green lemons in a dark plum bowl on a pink background, now framed in a grey mat with a white inner edge, lying on a desk beside a sketchbook page and pink paint smears."
+    }
+  ]
+}
